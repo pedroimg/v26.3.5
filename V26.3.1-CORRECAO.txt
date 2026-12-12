@@ -1,0 +1,7 @@
+Molly TV V26.3.1 — correção pontual
+
+Hospedagem: substituídas duas chamadas str_contains por strpos com comparação estrita, para evitar o erro de função inexistente.
+Login: botão Conectar via código fixo, independente da visibilidade dos servidores ou da configuração activation26. O botão continua usando a autenticação existente.
+Android: versão 26.3.1, versionCode 41; assinatura, pacote e DNS preservados.
+Instale a hospedagem primeiro, sem apagar data e uploads. Teste o Web e o APK atual. Para garantir a alteração no JS local e na tela offline do Android, compile o ZIP atualizado pelo mesmo workflow e assinatura.
+Validação local: sintaxe PHP e JavaScript, renderização PHP e configuração de teste com todos os servidores ocultos e str_contains desativada (PHP 8.4, com substituto temporário de mb_substr apenas no ambiente de teste), validação de caminho inválido e teste isolado de montagem do botão. PHP real de produção e compilação Android não testados.

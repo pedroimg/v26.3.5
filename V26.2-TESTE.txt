@@ -1,0 +1,8 @@
+Molly TV V26.2 — atualização de teste sobre a V26.1 consolidada
+
+Nova função: código identificador de servidor pago.
+No painel, abra Servidores > Editar, salve o servidor como pago (se novo) e informe o código personalizado no campo Código do servidor. Clique em Salvar código do servidor. Deixe o campo vazio e salve para remover o identificador. Os códigos podem conter de 1 a 64 caracteres (letras, números, espaços internos, ponto, hífen e sublinhado). Zeros à esquerda são preservados. Não reutilize códigos de ativação individual, gratuito ou teste automático.
+No Android e Player Web, abra Conectar via código, informe o código do servidor e pressione Prosseguir. O mesmo modal mostra o nome do servidor e os campos Usuário e Senha. Não há consulta ao servidor de transmissão na etapa de identificação. A validação ocorre ao solicitar a conexão. Códigos dos outros três tipos mantêm seus fluxos anteriores. Assinaturas pré-cadastradas mantêm limites e vínculos existentes.
+O identificador do servidor não é uma senha. Não altere as regras de autenticação, controle parental ou bloqueio por perfil. As prévias continuam usando exclusivamente amostras de demonstração autorizadas conforme a V26.1.
+Instalação: backup; atualize a hospedagem de teste preservando data e uploads. Compile o Android com a mesma assinatura. Versão 26.2, versionCode 39; DNS preservado. O aplicativo Windows independente não foi alterado.
+Validação: lint PHP e sintaxe JavaScript dos arquivos modificados; testes isolados do fluxo e códigos com servidor de autenticação simulado. Não houve compilação Android, teste em dispositivo real, teste de transmissão ou validação de conexão ao servidor de produção.

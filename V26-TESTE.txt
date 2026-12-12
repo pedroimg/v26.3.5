@@ -1,0 +1,7 @@
+Molly TV V26 - CANDIDATA DE TESTE (Android)
+Base: V25 Android nossaloja. Endereço, assinatura e identificador do aparelho preservados.
+Requer a hospedagem V26 de teste correspondente.
+Inclui ativação por código, limite de dispositivos, autorização de acesso grátis e desvinculação da assinatura atual.
+A prévia de conteúdo bloqueado não foi implementada. O bloqueio original foi preservado.
+Não é um APK compilado. Execute o workflow do GitHub e teste em aparelho separado antes de distribuir.
+O endereço original usa HTTP: para uso real com credenciais e códigos, recomenda-se HTTPS válido e revisão de segurança.

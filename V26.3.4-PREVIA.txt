@@ -1,0 +1,4 @@
+Molly TV V26.3.4 — ajuste visual da prévia sobre a V26.3.3.
+Prévia de fontes públicas autorizadas e adequadas a todos os públicos: desfoque forte no vídeo, áudio normal, mensagem e imagem QR de Suporte/Contratar (quando configurada e visível) sobrepostas, botão de contato e retorno. Contagem de 60 segundos começa no evento playing. Ao fechar ou sair, encerra a mídia. A rádio mantém áudio, sem vídeo. O temporizador de Jogos permanece inalterado.
+A validação de fontes, as regras de assinatura, os filtros de conteúdo e o PIN não foram alterados. Não foi introduzido redirecionamento HTTPS para HTTP. O campo de fonte continua necessário; o título do painel esclarece isso. O link Abrir player continua relativo.
+Atualize hospedagem preservando data e uploads; compile o Android pelo GitHub. Verificação local de sintaxe JS e PHP e integridade ZIP; não equivale a teste de reprodução ou compilação em dispositivo.

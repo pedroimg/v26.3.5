@@ -1,0 +1,4 @@
+Molly TV V26.3.5 — revisão parcial de prévia sobre V26.3.4.
+Rádio pública: na aba Rádio, editar uma estação existente e marcar autorização de prévia para todos os públicos. Reutiliza o endereço original validado, sem repetir URL. Mudança do nome/endereço exige nova confirmação; fontes de assinatura não são elegíveis. A autorização só é aplicada quando a seção Rádio estiver em modo prévia. Fontes alternativas já cadastradas são preservadas.
+Canais, Filmes e Séries: permanecem exigindo fontes públicas autorizadas de demonstração. Não é liberada a reprodução automática de endereços protegidos por credenciais da assinatura. Aviso distingue prévia indisponível de falha de reprodução. Mantidos o desfoque, aviso sobreposto, áudio e temporizador de 60 segundos, filtros e controle parental.
+Nenhuma mudança nas regras de código, assinatura, DNS ou HTTPS. Preserve data e uploads ao atualizar. Compilação Android e reprodução real não testadas.
